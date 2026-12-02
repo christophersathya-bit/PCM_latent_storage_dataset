@@ -1,10 +1,10 @@
 # PCM Latent Heat Storage Dataset ML and CFD ready
 
-![Materials](https://img.shields.io/badge/materials-766-2a78d6) ![Columns](https://img.shields.io/badge/columns-52-blue) ![CFD-ready](https://img.shields.io/badge/CFD--ready-302-eb6834) ![Sources](https://img.shields.io/badge/sources-36-1baf7a) ![Format](https://img.shields.io/badge/format-CSV-555555) ![Version](https://img.shields.io/badge/version-1.7-555555)
+![Materials](https://img.shields.io/badge/materials-916-2a78d6) ![Columns](https://img.shields.io/badge/columns-52-blue) ![CFD-ready](https://img.shields.io/badge/CFD--ready-303-eb6834) ![Sources](https://img.shields.io/badge/sources-48-1baf7a) ![Format](https://img.shields.io/badge/format-CSV-555555) ![Version](https://img.shields.io/badge/version-1.8-555555)
 
-A curated, machine-learning-ready dataset of **766 solid–liquid phase change materials (PCMs)** plus a separate table of **197 composite PCMs** for latent heat thermal energy storage, spanning **−74 °C to 1085 °C** and covering organics, salt hydrates, molten salts, metals, eutectics, composites and commercial products from 16 suppliers. Every row carries its source and a data-quality flag. **Solid–liquid PCMs only:** solid–solid PCMs (e.g. pentaerythritol, PlusICE X series) are excluded. Built for **machine learning**, **CFD simulation** (enthalpy–porosity models in Fluent, COMSOL, OpenFOAM) and **chemistry / materials screening**.
+A curated, machine-learning-ready dataset of **916 solid–liquid phase change materials (PCMs)** plus a separate table of **229 composite PCMs** for latent heat thermal energy storage, spanning **−74 °C to 1085 °C** and covering organics, salt hydrates, molten salts, metals, eutectics, composites and commercial products from 16 suppliers. Every row carries its source and a data-quality flag. **Solid–liquid PCMs only:** solid–solid PCMs (e.g. pentaerythritol, PlusICE X series) are excluded. Built for **machine learning**, **CFD simulation** (enthalpy–porosity models in Fluent, COMSOL, OpenFOAM) and **chemistry / materials screening**.
 
-Compiled by **Christopher Sathiya Satchi**, October 2026. Version history: [`CHANGELOG.md`](CHANGELOG.md).
+Compiled by **Christopher Sathiya Satchi**, October–December 2026. Version history: [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 
@@ -12,11 +12,11 @@ Compiled by **Christopher Sathiya Satchi**, October 2026. Version history: [`CHA
 
 | File | What it is |
 |---|---|
-| [`data/pcm_ml_ready_v1_7.csv`](data/pcm_ml_ready_v1_7.csv) | Full dataset: 766 rows × 52 columns, UTF-8 |
-| [`data/pcm_cfd_ready_v1_7.csv`](data/pcm_cfd_ready_v1_7.csv) | CFD-ready subset: 302 materials in SI units (K, J/kg, J/(kg·K), W/(m·K), kg/m³, Pa·s, 1/K) |
+| [`data/pcm_ml_ready_v1_8.csv`](data/pcm_ml_ready_v1_8.csv) | Full dataset: 916 rows × 52 columns, UTF-8 |
+| [`data/pcm_cfd_ready_v1_8.csv`](data/pcm_cfd_ready_v1_8.csv) | CFD-ready subset: 303 materials in SI units (K, J/kg, J/(kg·K), W/(m·K), kg/m³, Pa·s, 1/K) |
 | [`data/columns.csv`](data/columns.csv) | Data dictionary for the full dataset (unit, type, description) |
 | [`data/columns_cfd.csv`](data/columns_cfd.csv) | Data dictionary for the CFD subset |
-| [`data/pcm_composites_v1_7.csv`](data/pcm_composites_v1_7.csv) | Composite PCMs: 197 rows with base PCM, support/shell, filler, PCM loading, Tm, latent heat, conductivity, nucleating agent and supercooling |
+| [`data/pcm_composites_v1_8.csv`](data/pcm_composites_v1_8.csv) | Composite PCMs: 229 rows with base PCM, support/shell, filler, PCM loading, Tm, latent heat, conductivity, nucleating agent and supercooling |
 | [`data/columns_composites.csv`](data/columns_composites.csv) | Data dictionary for the composites table |
 | [`images/`](images/) | Charts shown in this README (SVG) |
 
@@ -37,26 +37,26 @@ Compiled by **Christopher Sathiya Satchi**, October 2026. Version history: [`CHA
 
 ![Solid and liquid property values](images/solid_liquid_coverage.svg)
 
-Median thermal conductivity by category: organics **0.21**, commercial **0.52**, inorganics **0.54**, eutectics **0.92**, composites **4.3**, metals **82 W/(m·K)**. Conductivity spans more than three orders of magnitude, which is the main design trade-off between PCM classes.
+Median thermal conductivity by category: organics **0.21**, commercial **0.52**, inorganics **0.54**, eutectics **0.78**, composites **1.6**, metals **82 W/(m·K)**. Conductivity spans more than three orders of magnitude, which is the main design trade-off between PCM classes.
 
 ---
 
 ## For CFD users
 
-[`data/pcm_cfd_ready_v1_7.csv`](data/pcm_cfd_ready_v1_7.csv) contains every material with at least one value each of specific heat, thermal conductivity and density, converted to SI units for direct use in enthalpy–porosity models.
+[`data/pcm_cfd_ready_v1_8.csv`](data/pcm_cfd_ready_v1_8.csv) contains every material with at least one value each of specific heat, thermal conductivity and density, converted to SI units for direct use in enthalpy–porosity models.
 
 | Tier | Meaning | Materials |
 |---|---|---|
-| **A** | Solid & liquid cp, k, ρ **+** liquid viscosity **+** thermal expansion β — ready for natural-convection (Boussinesq) simulations | 1 (n-octadecane) |
+| **A** | Solid & liquid cp, k, ρ **+** liquid viscosity **+** thermal expansion β — ready for natural-convection (Boussinesq) simulations | 2 (n-octadecane, gallium) |
 | **B** | Solid & liquid cp, k, ρ reported separately — ready for conduction-dominated models | 64 |
 | **C** | At least one value of each property. A phase-unspecified value is used for both phases (165), or a value reported for only one phase is copied to the other (72). The `phase_assumed` column says which. Check these before relying on solid/liquid contrast | 237 |
 
 Additional CFD properties in the full dataset:
 
-- **Liquid viscosity** (`mu_liquid_mPas`) for 10 materials: n-octadecane (Faden 2019 review correlation), LiNO₃, NaNO₃, KNO₃, NaCl, KCl, NaBr (NIST reference correlations, Tasidou 2019), solar salt 60:40 (DLR 2022) and two Rubitherm paraffins (Kraiem 2019).
-- **Thermal expansion β** (`beta_liquid_1K`) for 6 materials, from published density–temperature correlations.
-- **Solidus / liquidus** (`T_melt_start_C`, `T_melt_end_C`) for 44 materials, from manufacturer melting ranges and DSC onset/peak.
-- **Volume change on melting** (`vol_change_melting_pct`) for 95 materials, from solid and liquid densities — needed to size containers.
+- **Liquid viscosity** (`mu_liquid_mPas`) for 11 materials: gallium (Yao 2026 correlation), n-octadecane (Faden 2019 review correlation), LiNO₃, NaNO₃, KNO₃, NaCl, KCl, NaBr (NIST reference correlations, Tasidou 2019), solar salt 60:40 (DLR 2022) and two Rubitherm paraffins (Kraiem 2019).
+- **Thermal expansion β** (`beta_liquid_1K`) for 7 materials, from published density–temperature correlations.
+- **Solidus / liquidus** (`T_melt_start_C`, `T_melt_end_C`) for 80 materials, from manufacturer melting ranges and DSC onset/end.
+- **Volume change on melting** (`vol_change_melting_pct`) for 96 materials, from solid and liquid densities — needed to size containers.
 - **Liquid thermal conductivity** for six molten salts from NIST reference correlations (Chliatzou 2018).
 
 Viscosity and β are still sparse. Most PCM literature reports only Tm, latent heat, cp, k and ρ; for natural-convection studies of other materials, measured viscosity is needed.
@@ -65,16 +65,16 @@ Viscosity and β are still sparse. Most PCM literature reports only Tm, latent h
 
 ## Composite PCMs
 
-[`data/pcm_composites_v1_7.csv`](data/pcm_composites_v1_7.csv) lists 197 composite PCMs from six reviews (2016–2026): porous-silica composites, carbon-filled and thermally conductive form-stable composites, microencapsulated PCMs and stabilised eutectic salt hydrates. Each row gives the base PCM, the support or shell, the filler, the PCM loading (wt%), the composite's melting temperature, latent heat and thermal conductivity where reported, the pure PCM's values for comparison, and any nucleating agent with its supercooling. The 133 composites that report both Tm and latent heat also appear in the main dataset with category `Composite`.
+[`data/pcm_composites_v1_8.csv`](data/pcm_composites_v1_8.csv) lists 229 composite PCMs from eight reviews and five primary papers (2016–2026): porous-silica composites, carbon-filled and thermally conductive form-stable composites, microencapsulated PCMs and stabilised eutectic salt hydrates. Each row gives the base PCM, the support or shell, the filler, the PCM loading (wt%), the composite's melting temperature, latent heat and thermal conductivity where reported, the pure PCM's values for comparison, and any nucleating agent with its supercooling. The 165 composites that report both Tm and latent heat also appear in the main dataset with category `Composite`.
 
-Values are copied from review tables (`data_status` = secondary review table). The review's reference number is kept in `review_ref`, so each value can be traced to the original paper.
+Most values are copied from review tables (`data_status` = secondary review table); the review's reference number is kept in `review_ref`, so each value can be traced to the original paper. Composites added in v1.8 from primary papers (Hu 2026, Guo 2026, Fu 2025, Liang 2026) are marked as measured.
 
 ---
 
 ## For chemistry and materials users
 
-- **InChIKey and SMILES** (from PubChem) for 114 pure compounds, plus **CAS numbers** in the full workbook.
-- Chemical formula, molar mass, atom counts, hydrate water count and water mass fraction for 134 compounds.
+- **InChIKey and SMILES** (from PubChem) for 120 entries, plus **CAS numbers** in the full workbook.
+- Chemical formula, molar mass, atom counts, hydrate water count and water mass fraction for 141 entries.
 - Eutectic compositions (wt% or mol%) in the `name` / subclass fields.
 - **Melting behaviour** where a source states it explicitly (e.g. Na₂SO₄·10H₂O incongruent; sodium acetate trihydrate incongruent if overheated) and literature supercooling for selected salt hydrates.
 - Several materials appear with values from more than one source, so the spread of published data can be examined directly.
@@ -125,7 +125,7 @@ Full list with units: [`data/columns.csv`](data/columns.csv). Units are also enc
 import pandas as pd
 from sklearn.model_selection import GroupKFold
 
-df = pd.read_csv("data/pcm_ml_ready_v1_7.csv")
+df = pd.read_csv("data/pcm_ml_ready_v1_8.csv")
 
 # Example: pure compounds and eutectics only, highest-quality rows first
 core = df[df.in_core_set == 1]
@@ -140,7 +140,7 @@ for train, test in GroupKFold(n_splits=5).split(X, y, groups=core.group_id):
     ...
 
 # CFD: tier A/B materials in SI units
-cfd = pd.read_csv("data/pcm_cfd_ready_v1_7.csv")
+cfd = pd.read_csv("data/pcm_cfd_ready_v1_8.csv")
 print(cfd[cfd.tier.isin(["A", "B"])][["name", "T_melt_K", "latent_heat_J_per_kg",
       "rho_solid_kg_per_m3", "rho_liquid_kg_per_m3", "k_solid_W_per_mK", "k_liquid_W_per_mK"]])
 ```
@@ -154,6 +154,7 @@ print(cfd[cfd.tier.isin(["A", "B"])][["name", "T_melt_K", "latent_heat_J_per_kg"
 | Reviews | Zalba et al. 2003; Sharma et al. 2009; Kenisarin 2010; Abhat 1983; Xie et al. 2017; Hirschey et al. 2018 (ORNL); Mao et al. 2025 |
 | Measured | Müller et al. 2020, *Materials* 13, 4486 (consistent DSC method) |
 | Added in v1.7 | Composites and microcapsules: Mitran et al. 2021 (*Molecules* 26, 241); Yang et al. 2019 (*Molecules* 24, 2055); *Materials* 19, 1156 (2026); Hamad et al. 2021 (*Appl. Sci.* 11, 11900); Kurdi et al. 2021 (*Materials* 14, 5328); Cervantes Ramírez et al. 2025 (*J. Compos. Sci.* 9, 667). Eutectics: Zhou et al. 2023 (*Separations* 10, 49, measured); Liu et al. 2023 (*Buildings* 13, 3043, measured); Ke 2017 via Hamad 2021; salt–water eutectics via Xie et al. 2017; Rashid et al. 2023 (*J. Compos. Sci.* 7, 338). Products: Micronal, Energain, Devan, Henkel, Rubitherm SP/GR via Kurdi 2021 |
+| Added in v1.8 | High-temperature salts: Ganninger et al. 2026 (*J. Energy Storage*, 121342); nitrate salts: Mao et al. 2026 (*Sol. Energy Mater. Sol. Cells*, 114402), Feng et al. 2025 (*Renew. Energy*, 125158, measured); eutectics: Anand et al. 2025 (*Alexandria Eng. J.*), Ke 2017 and Nazir et al. 2018 (*Appl. Therm. Eng.*, measured), Alkan et al. 2025 (*Sol. Energy Adv.*, measured n-alkanes and eutectics), Hammou et al. 2026 (sugar alcohols); composites: Hu et al. 2026, Guo et al. 2026, Fu et al. 2025, Liang et al. 2026 (measured), Mim et al. 2026 (review); liquid gallium: Yao et al. 2026 (*Ann. Nucl. Energy*) |
 | Open datasets (CC BY 4.0) | University of Lleida / CORA: [10.34810/data1218](https://doi.org/10.34810/data1218), [10.34810/data2156](https://doi.org/10.34810/data2156), [10.34810/data1822](https://doi.org/10.34810/data1822) |
 | Property reference data | Faden et al. 2019 (*Materials* 12, 2974, n-octadecane review); Tasidou et al. 2019 and Chliatzou et al. 2018 (*J. Phys. Chem. Ref. Data*, NIST molten-salt viscosity and conductivity); Bonk & Bauer 2022 (DLR, solar salt); Serrano-López et al. 2013 (molten salts database); Lasfargues et al. 2015; Kraiem et al. 2019 |
 | Melting behaviour | Hirschey et al. 2018; Prabhu et al. 2012; Liu et al. 2024 (*Nanomaterials* 14, 1077); Xie et al. 2017 |
@@ -163,13 +164,15 @@ print(cfd[cfd.tier.isin(["A", "B"])][["name", "T_melt_K", "latent_heat_J_per_kg"
 
 Published values for the same material can differ by 10–20 %. Use `sample_weight` or filter on `data_status` when precision matters.
 
+**Checked against original papers (v1.8):** 11 fatty-acid eutectic rows taken from a 2021 review were compared with the original papers (Ke 2017; Nazir et al. 2018). Ten of them turned out to be Ke's *theoretically calculated* melting points and latent heats, not the measured values; they were corrected to the measured DSC values and marked `Measured … replaces review value`.
+
 ---
 
 ## Citation
 
 If you use this dataset, please cite it (GitHub's **Cite this repository** button gives APA and BibTeX):
 
-> Sathiya Satchi, C. (2026). *PCM Latent Heat Storage Dataset ML and CFD ready* (v1.7) [Data set]. GitHub. https://github.com/christophersathya-bit/PCM_latent_storage_dataset
+> Sathiya Satchi, C. (2026). *PCM Latent Heat Storage Dataset ML and CFD ready* (v1.8) [Data set]. GitHub. https://github.com/christophersathya-bit/PCM_latent_storage_dataset
 
 ## Licence
 
