@@ -1,298 +1,312 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
 "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="483.8pt" height="314.8pt" viewBox="0 0 483.8 314.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="454.9pt" height="314.9pt" viewBox="0 0 454.9 314.9" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <defs>
 <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
 </defs>
 <g id="figure_1">
 <g id="patch_1">
-<path d="M 0 314.8 
-L 483.8 314.8 
-L 483.8 0 
+<path d="M 0 314.9 
+L 454.9 314.9 
+L 454.9 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
 </g>
 <g id="axes_1">
 <g id="patch_2">
-<path d="M 76.4 274.6 
-L 467.0 274.6 
-L 467.0 41.8 
-L 76.4 41.8 
+<path d="M 74.0 276.7 
+L 442.2 276.7 
+L 442.2 38.3 
+L 74.0 38.3 
 z
 " style="fill: #ffffff"/>
 </g>
 <g id="matplotlib.axis_1">
 <g id="xtick_1">
 <g id="line2d_1">
-<path d="M 76.4 274.6 
-L 76.4 41.8 
-" clip-path="url(#p4ebdb3199e)" style="fill: none; stroke: #e6e9ee; stroke-width: 0.8; stroke-linecap: square"/>
+<path d="M 74.0 276.7 
+L 74.0 38.3 
+" clip-path="url(#pd755a87a6b)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
 </g>
 <g id="line2d_2">
 <defs>
-<path id="mb9e8566cc2" d="M 0 0 
+<path id="m1c2bc1ee41" d="M 0 0 
 L 0 3.5 
 " style="stroke: #5b6577; stroke-width: 0.8"/>
 </defs>
 <g>
-<use xlink:href="#mb9e8566cc2" x="76.4" y="274.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+<use xlink:href="#m1c2bc1ee41" x="74.0" y="276.7" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_1">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="76.4" y="290.0" transform="rotate(-0 76.4 290.0)">0</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="74.0" y="291.3" transform="rotate(-0 74.0 291.3)">0</text>
 </g>
 </g>
 <g id="xtick_2">
 <g id="line2d_3">
-<path d="M 125.1 274.6 
-L 125.1 41.8 
-" clip-path="url(#p4ebdb3199e)" style="fill: none; stroke: #e6e9ee; stroke-width: 0.8; stroke-linecap: square"/>
+<path d="M 122.9 276.7 
+L 122.9 38.3 
+" clip-path="url(#pd755a87a6b)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
 </g>
 <g id="line2d_4">
 <g>
-<use xlink:href="#mb9e8566cc2" x="125.1" y="274.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+<use xlink:href="#m1c2bc1ee41" x="122.9" y="276.7" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_2">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="125.1" y="290.0" transform="rotate(-0 125.1 290.0)">50</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="122.9" y="291.3" transform="rotate(-0 122.9 291.3)">50</text>
 </g>
 </g>
 <g id="xtick_3">
 <g id="line2d_5">
-<path d="M 173.9 274.6 
-L 173.9 41.8 
-" clip-path="url(#p4ebdb3199e)" style="fill: none; stroke: #e6e9ee; stroke-width: 0.8; stroke-linecap: square"/>
+<path d="M 171.9 276.7 
+L 171.9 38.3 
+" clip-path="url(#pd755a87a6b)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
 </g>
 <g id="line2d_6">
 <g>
-<use xlink:href="#mb9e8566cc2" x="173.9" y="274.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+<use xlink:href="#m1c2bc1ee41" x="171.9" y="276.7" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_3">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="173.9" y="290.0" transform="rotate(-0 173.9 290.0)">100</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="171.9" y="291.3" transform="rotate(-0 171.9 291.3)">100</text>
 </g>
 </g>
 <g id="xtick_4">
 <g id="line2d_7">
-<path d="M 222.6 274.6 
-L 222.6 41.8 
-" clip-path="url(#p4ebdb3199e)" style="fill: none; stroke: #e6e9ee; stroke-width: 0.8; stroke-linecap: square"/>
+<path d="M 220.9 276.7 
+L 220.9 38.3 
+" clip-path="url(#pd755a87a6b)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
 </g>
 <g id="line2d_8">
 <g>
-<use xlink:href="#mb9e8566cc2" x="222.6" y="274.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+<use xlink:href="#m1c2bc1ee41" x="220.9" y="276.7" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_4">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="222.6" y="290.0" transform="rotate(-0 222.6 290.0)">150</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="220.9" y="291.3" transform="rotate(-0 220.9 291.3)">150</text>
 </g>
 </g>
 <g id="xtick_5">
 <g id="line2d_9">
-<path d="M 271.3 274.6 
-L 271.3 41.8 
-" clip-path="url(#p4ebdb3199e)" style="fill: none; stroke: #e6e9ee; stroke-width: 0.8; stroke-linecap: square"/>
+<path d="M 269.9 276.7 
+L 269.9 38.3 
+" clip-path="url(#pd755a87a6b)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
 </g>
 <g id="line2d_10">
 <g>
-<use xlink:href="#mb9e8566cc2" x="271.3" y="274.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+<use xlink:href="#m1c2bc1ee41" x="269.9" y="276.7" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_5">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="271.3" y="290.0" transform="rotate(-0 271.3 290.0)">200</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="269.9" y="291.3" transform="rotate(-0 269.9 291.3)">200</text>
 </g>
 </g>
 <g id="xtick_6">
 <g id="line2d_11">
-<path d="M 320.0 274.6 
-L 320.0 41.8 
-" clip-path="url(#p4ebdb3199e)" style="fill: none; stroke: #e6e9ee; stroke-width: 0.8; stroke-linecap: square"/>
+<path d="M 318.9 276.7 
+L 318.9 38.3 
+" clip-path="url(#pd755a87a6b)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
 </g>
 <g id="line2d_12">
 <g>
-<use xlink:href="#mb9e8566cc2" x="320.0" y="274.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+<use xlink:href="#m1c2bc1ee41" x="318.9" y="276.7" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_6">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="320.0" y="290.0" transform="rotate(-0 320.0 290.0)">250</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="318.9" y="291.3" transform="rotate(-0 318.9 291.3)">250</text>
 </g>
 </g>
 <g id="xtick_7">
 <g id="line2d_13">
-<path d="M 368.7 274.6 
-L 368.7 41.8 
-" clip-path="url(#p4ebdb3199e)" style="fill: none; stroke: #e6e9ee; stroke-width: 0.8; stroke-linecap: square"/>
+<path d="M 367.9 276.7 
+L 367.9 38.3 
+" clip-path="url(#pd755a87a6b)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
 </g>
 <g id="line2d_14">
 <g>
-<use xlink:href="#mb9e8566cc2" x="368.7" y="274.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+<use xlink:href="#m1c2bc1ee41" x="367.9" y="276.7" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_7">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="368.7" y="290.0" transform="rotate(-0 368.7 290.0)">300</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="367.9" y="291.3" transform="rotate(-0 367.9 291.3)">300</text>
 </g>
 </g>
 <g id="xtick_8">
 <g id="line2d_15">
-<path d="M 417.4 274.6 
-L 417.4 41.8 
-" clip-path="url(#p4ebdb3199e)" style="fill: none; stroke: #e6e9ee; stroke-width: 0.8; stroke-linecap: square"/>
+<path d="M 416.9 276.7 
+L 416.9 38.3 
+" clip-path="url(#pd755a87a6b)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
 </g>
 <g id="line2d_16">
 <g>
-<use xlink:href="#mb9e8566cc2" x="417.4" y="274.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+<use xlink:href="#m1c2bc1ee41" x="416.9" y="276.7" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_8">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="417.4" y="290.0" transform="rotate(-0 417.4 290.0)">350</text>
-</g>
-</g>
-<g id="xtick_9">
-<g id="line2d_17">
-<path d="M 466.1 274.6 
-L 466.1 41.8 
-" clip-path="url(#p4ebdb3199e)" style="fill: none; stroke: #e6e9ee; stroke-width: 0.8; stroke-linecap: square"/>
-</g>
-<g id="line2d_18">
-<g>
-<use xlink:href="#mb9e8566cc2" x="466.1" y="274.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="416.9" y="291.3" transform="rotate(-0 416.9 291.3)">350</text>
 </g>
 </g>
 <g id="text_9">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5b6577" x="466.1" y="290.0" transform="rotate(-0 466.1 290.0)">400</text>
-</g>
-</g>
-<g id="text_10">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1d2433" x="271.7" y="305.0" transform="rotate(-0 271.7 305.0)">Number of materials</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1d2433" x="258.1" y="305.3" transform="rotate(-0 258.1 305.3)">Number of materials</text>
 </g>
 </g>
 <g id="matplotlib.axis_2">
 <g id="ytick_1">
-<g id="line2d_19"/>
-<g id="text_11">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="72.9" y="256.6" transform="rotate(-0 72.9 256.6)">Commercial</text>
+<g id="line2d_17">
+<defs>
+<path id="m9f3c4aae3e" d="M 0 0 
+L -3.5 0 
+" style="stroke: #5b6577; stroke-width: 0.8"/>
+</defs>
+<g>
+<use xlink:href="#m9f3c4aae3e" x="74.0" y="253.9" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_10">
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="67.0" y="257.7" transform="rotate(-0 67.0 257.7)">Commercial</text>
 </g>
 </g>
 <g id="ytick_2">
-<g id="line2d_20"/>
-<g id="text_12">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="72.9" y="218.9" transform="rotate(-0 72.9 218.9)">Composite</text>
+<g id="line2d_18">
+<g>
+<use xlink:href="#m9f3c4aae3e" x="74.0" y="215.3" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_11">
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="67.0" y="219.1" transform="rotate(-0 67.0 219.1)">Composite</text>
 </g>
 </g>
 <g id="ytick_3">
-<g id="line2d_21"/>
-<g id="text_13">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="72.9" y="181.2" transform="rotate(-0 72.9 181.2)">Eutectic</text>
+<g id="line2d_19">
+<g>
+<use xlink:href="#m9f3c4aae3e" x="74.0" y="176.7" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_12">
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="67.0" y="180.5" transform="rotate(-0 67.0 180.5)">Eutectic</text>
 </g>
 </g>
 <g id="ytick_4">
-<g id="line2d_22"/>
-<g id="text_14">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="72.9" y="143.6" transform="rotate(-0 72.9 143.6)">Metallic</text>
+<g id="line2d_20">
+<g>
+<use xlink:href="#m9f3c4aae3e" x="74.0" y="138.2" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_13">
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="67.0" y="142.0" transform="rotate(-0 67.0 142.0)">Metallic</text>
 </g>
 </g>
 <g id="ytick_5">
-<g id="line2d_23"/>
-<g id="text_15">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="72.9" y="105.9" transform="rotate(-0 72.9 105.9)">Inorganic</text>
+<g id="line2d_21">
+<g>
+<use xlink:href="#m9f3c4aae3e" x="74.0" y="99.6" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_14">
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="67.0" y="103.4" transform="rotate(-0 67.0 103.4)">Inorganic</text>
 </g>
 </g>
 <g id="ytick_6">
-<g id="line2d_24"/>
-<g id="text_16">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="72.9" y="68.2" transform="rotate(-0 72.9 68.2)">Organic</text>
+<g id="line2d_22">
+<g>
+<use xlink:href="#m9f3c4aae3e" x="74.0" y="61.1" style="fill: #5b6577; stroke: #5b6577; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_15">
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5b6577" x="67.0" y="64.9" transform="rotate(-0 67.0 64.9)">Organic</text>
 </g>
 </g>
 </g>
 <g id="patch_3">
-<path d="M 76.4 264.1 
-L 425.2 264.1 
-L 425.2 240.7 
-L 76.4 240.7 
+<path d="M 74.0 265.8 
+L 424.7 265.8 
+L 424.7 241.9 
+L 74.0 241.9 
 z
-" clip-path="url(#p4ebdb3199e)" style="fill: #008300"/>
+" clip-path="url(#pd755a87a6b)" style="fill: #008300"/>
 </g>
 <g id="patch_4">
-<path d="M 76.4 226.4 
-L 215.7 226.4 
-L 215.7 203.0 
-L 76.4 203.0 
+<path d="M 74.0 227.3 
+L 245.4 227.3 
+L 245.4 203.4 
+L 74.0 203.4 
 z
-" clip-path="url(#p4ebdb3199e)" style="fill: #e87ba4"/>
+" clip-path="url(#pd755a87a6b)" style="fill: #e87ba4"/>
 </g>
 <g id="patch_5">
-<path d="M 76.4 188.7 
-L 192.4 188.7 
-L 192.4 165.4 
-L 76.4 165.4 
+<path d="M 74.0 188.7 
+L 299.3 188.7 
+L 299.3 164.8 
+L 74.0 164.8 
 z
-" clip-path="url(#p4ebdb3199e)" style="fill: #eda100"/>
+" clip-path="url(#pd755a87a6b)" style="fill: #eda100"/>
 </g>
 <g id="patch_6">
-<path d="M 76.4 151.1 
-L 92.0 151.1 
-L 92.0 127.7 
-L 76.4 127.7 
+<path d="M 74.0 150.1 
+L 89.6 150.1 
+L 89.6 126.2 
+L 74.0 126.2 
 z
-" clip-path="url(#p4ebdb3199e)" style="fill: #1baf7a"/>
+" clip-path="url(#pd755a87a6b)" style="fill: #1baf7a"/>
 </g>
 <g id="patch_7">
-<path d="M 76.4 113.4 
-L 138.8 113.4 
-L 138.8 90.0 
-L 76.4 90.0 
+<path d="M 74.0 111.6 
+L 136.7 111.6 
+L 136.7 87.7 
+L 74.0 87.7 
 z
-" clip-path="url(#p4ebdb3199e)" style="fill: #eb6834"/>
+" clip-path="url(#pd755a87a6b)" style="fill: #eb6834"/>
 </g>
 <g id="patch_8">
-<path d="M 76.4 75.7 
-L 140.7 75.7 
-L 140.7 52.4 
-L 76.4 52.4 
+<path d="M 74.0 73.0 
+L 145.5 73.0 
+L 145.5 49.1 
+L 74.0 49.1 
 z
-" clip-path="url(#p4ebdb3199e)" style="fill: #2a78d6"/>
+" clip-path="url(#pd755a87a6b)" style="fill: #2a78d6"/>
 </g>
 <g id="patch_9">
-<path d="M 76.4 274.6 
-L 76.4 41.8 
+<path d="M 74.0 276.7 
+L 74.0 38.3 
 " style="fill: none; stroke: #9aa3b2; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
 </g>
 <g id="patch_10">
-<path d="M 76.4 274.6 
-L 467.0 274.6 
+<path d="M 74.0 276.7 
+L 442.2 276.7 
 " style="fill: none; stroke: #9aa3b2; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
 </g>
+<g id="text_16">
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="428.6" y="256.5" transform="rotate(-0 428.6 256.5)">358</text>
+</g>
 <g id="text_17">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="430.1" y="255.2" transform="rotate(-0 430.1 255.2)">358</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="249.3" y="217.9" transform="rotate(-0 249.3 217.9)">175</text>
 </g>
 <g id="text_18">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="220.6" y="217.6" transform="rotate(-0 220.6 217.6)">143</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="303.2" y="179.3" transform="rotate(-0 303.2 179.3)">230</text>
 </g>
 <g id="text_19">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="197.2" y="179.9" transform="rotate(-0 197.2 179.9)">119</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="93.6" y="140.8" transform="rotate(-0 93.6 140.8)">16</text>
 </g>
 <g id="text_20">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="96.9" y="142.2" transform="rotate(-0 96.9 142.2)">16</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="140.6" y="102.2" transform="rotate(-0 140.6 102.2)">64</text>
 </g>
 <g id="text_21">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="143.7" y="104.6" transform="rotate(-0 143.7 104.6)">64</text>
+<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="149.4" y="63.7" transform="rotate(-0 149.4 63.7)">73</text>
 </g>
 <g id="text_22">
-<text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="145.6" y="66.9" transform="rotate(-0 145.6 66.9)">66</text>
+<text style="font-size: 8.5px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5b6577" x="74.0" y="33.5" transform="rotate(-0 74.0 33.5)">Commercial products come from 16 suppliers</text>
 </g>
 <g id="text_23">
-<text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5b6577" x="76.4" y="34.7" transform="rotate(-0 76.4 34.7)">Commercial products come from 10 suppliers</text>
-</g>
-<g id="text_24">
-<text style="font-weight: 700; font-size: 14px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="76.4" y="17.8" transform="rotate(-0 76.4 17.8)">Materials by class</text>
+<text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2433" x="74.0" y="16.3" transform="rotate(-0 74.0 16.3)">Materials by class</text>
 </g>
 </g>
 </g>
 <defs>
-<clipPath id="p4ebdb3199e">
-<rect x="76.4" y="41.8" width="390.6" height="232.8"/>
+<clipPath id="pd755a87a6b">
+<rect x="74.0" y="38.3" width="368.2" height="238.3"/>
 </clipPath>
 </defs>
 </svg>
